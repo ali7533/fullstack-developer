@@ -1,0 +1,19 @@
+Important input types:
+
+Type	Purpose
+text	Normal text
+email	Email address
+password	Hidden password
+number	Numbers
+date	Date selection
+checkbox	Multiple selections
+radio	Single selection
+
+Common semantic elements:
+Element	Purpose
+header	Top section
+nav	Navigation
+main	Main content
+section	Content section
+article	Independent content
+footer	Bottom section

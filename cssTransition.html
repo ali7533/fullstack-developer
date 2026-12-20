@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #btn{
+            background-color:rgb(121, 121, 255);
+            transition:all 2s ease-in-out;
+
+        }
+        #btn:hover{
+            background-color:rgb(255, 121, 121);
+            transform:rotate(360deg);
+        }
+        #btn:active{
+            background-color:rgb(121, 255, 121);
+            transition-property:backgrouned-color;
+            transition-duration:2s;
+            transition-timing-function:ease-in-out;/*ease-in-out, ease-in, ease-out, linear*/
+        }
+    </style>
+</head>
+<body>
+    <button id="btn">Click</button>
+</body>
+</html>

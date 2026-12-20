@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .btn:hover{
+            animation-name:laa;
+            animation-duration:2s;
+            animation-iteration-count:infinite;/*infinite, 1, 2, 3*/
+            animation-direction:alternate;/*normal, reverse, alternate, alternate-reverse*/
+            animation-timing-function:ease-in-out;/*linear, ease, ease-in, ease-out, ease-in-out*/
+            animation-delay:1s;/*0s, 1s, 2s*/
+            animation-fill-mode:forwards;/*none, forwards, backwards, both*/
+            animation-play-state:running;/*running, paused*/
+        }
+        @keyframes laa{
+            0%{
+                .la{
+                transform:rotate(0deg);
+                background-color:rgb(121, 121, 255);}
+            }
+            50%{.la{
+                transform:rotate(180deg);
+                background-color:rgb(255, 121, 121);}
+            }
+            100%{.la{
+                transform:rotate(360deg);
+                background-color:rgb(121, 255, 121);
+            }}
+        }
+    </style>
+</head>
+<body>
+    <span class="la">hi lana</span>
+    <button class="btn">hi lana</button>
+</body>
+</html>

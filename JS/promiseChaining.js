@@ -1,0 +1,1 @@
+Promise.resolve(5).then(result=>result*2).then(result=>result+1).then(result=>console.log(result)).catch(err=>console.log(err))

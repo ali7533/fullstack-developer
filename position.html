@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            position:relative;
+            height:3000px;
+        }
+        .child{
+            position:absolute;
+            bottom:0;
+            right:0;
+        }
+        .child2{
+            position:absolute;
+            top:0;
+            left:0;
+        }
+        .fnav{
+            position:fixed;
+            top:50%;
+            left:50%;
+            width:10%;
+        }
+        .sticky{
+            position:sticky;
+            top:0px;
+            bottom:0px;
+        }
+    </style>
+</head>
+<body>
+  
+    <div class='fnav'style="height:100px;background:green;"></div>
+    <div class="container">
+        <div class="child" style="background:red;">a</div>
+            <div class='sticky'style="height:100px;background:red;">ddasff</div>
+
+        <div class="child2" style="background:blue;">b</div>
+        <div style="background:yellow;">c</div>
+
+    </div>
+    <div class='sticky'style="height:100px;background:red;"></div>
+</body>
+</html>

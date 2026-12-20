@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing:border-box;;
+        }
+        input[name]{
+            size:15;
+        }
+        input[name="name"]{
+            border:10px solid red;
+        }
+        input[name^="em"]{
+            border:10px solid blue;
+        }
+        input[name$="ord"]{
+            border:10px solid green;
+        }
+        .container .item{
+            border:1px solid black;
+            padding:10px;
+            margin:10px;
+        }
+        .container2 >.item{
+            border:1px solid black;
+            padding:10px;
+            margin:10px;
+        }
+        h2 + p{
+            color:red;
+        }
+        #h2 ~ p{
+            color:blue;
+        }
+        .btn:hover{
+            background-color:blue;
+            color:white;
+        }
+        .btn:active{
+            background-color:red;
+            color:white;
+        }
+        .btn:focus{
+            background-color:green;
+            color:white;
+        }
+        .btn:disabled{
+            background-color:grey;
+            color:white;
+        }
+        .btn:checked{
+            background-color:yellow;
+            color:white;
+        }
+        ol li:first-child{
+            color:red;
+        }
+        ol li:last-child{
+            color:blue;
+        }
+                ol li:nth-child(odd){
+            color:purple;
+        }
+        ol li:nth-child(even){
+            color:pink;
+        }  
+        ol li:nth-child(3){ 
+            color:green;
+        }
+        ol li:nth-child(4n){
+            color:orange;
+        }
+        input:enabled{
+            background-color:lightgreen;
+        }
+        input::placeholder{
+            color:grey;
+        }
+        h1::first-letter{
+            color:red;
+            font-size:50px;
+        }
+        h1::last-letter{
+            color:blue;
+            font-size:50px;
+        }
+        h1::selection{
+            background-color:yellow;
+            color:black;
+        }
+        h1::before{
+            content:"Before ";
+            color:green;
+        }
+        h1::after{
+            content:" After";
+            color:green;
+        }
+        div,p{
+            color:purple;
+        }
+    </style>
+</head>
+<body>
+    <form action="">
+        <label for="name">Name</label>
+        <input type="text" name="name" id="name">
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email">
+        <label for="password">Password</label>
+        <input type="password" name="password" id="password">
+        <button type="submit">Submit</button>
+    </form>
+    <div class="container">
+        <div class="item">dfa</div>
+        <div class="item">dfa</div>
+        <div class="item">dfa</div>
+        <div class="item">dfa</div>
+        <div class="item">dfa</div>
+        <section class="section">
+              <div class="item">dfa</div>
+        <div class="item">dfa</div>
+        <div class="item">dfa</div>
+        <div class="item">dfa</div>
+        </section>
+
+    </div>
+        <div class="container2">
+        <div class="item">dfa</div>
+        <div class="item">dfa</div>
+        <div class="item">dfa</div>
+        <div class="item">dfa</div>
+        <div class="item">dfa</div>
+        <section class="section">
+              <div class="item">dfa</div>
+        <div class="item">dfa</div>
+        <div class="item">dfa</div>
+        <div class="item">dfa</div>
+        </section>
+
+    </div>
+    <hr>
+    <h2>CSS Selectors</h2>
+    <p>CSS selectors are used to select the HTML elements based on their id, class, type, attributes, values of attributes, etc.</p>
+    <p>CSS selectors are used to "find" (or select) the HTML elements you want to style.</p>
+<hr>
+    <p>There are different types of CSS selectors, such as:</p>
+    <h2 id="h2">sibling selectors</h2>
+    <p>This is a paragraph that comes after an h2 element.</p>
+    <p>This is another paragraph that comes after the same h2 element.</p>
+
+<hr>
+    <button class="btn">Click Me</button>
+    <input type="text" name="text" class="btn">
+    <hr>
+    <ol>
+        <li>Universal Selector</li>
+        <li>Type Selector</li>
+        <li>Class Selector</li>
+        <li>ID Selector</li>
+        <li>Group Selector</li>
+        <li>Attribute Selector</li>
+        <li>Pseudo-class Selector</li>
+        <li>Pseudo-element Selector</li>
+    </ol>
+<input type="text"id="name" name="name">
+<input type="email" name="email">
+<input type="password" name="password"> 
+<h1>CSS Selectors</h1>
+</body>
+</html>

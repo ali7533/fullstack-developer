@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <style>
+            .container{
+                height:100vh;
+                display:grid;
+                grid-template-columns:repeat(2,1fr);
+                gap:15px;
+                padding:30px;
+                text-align:center;
+            }
+        </style>
+    </head>
+<body>
+    <div class="container">
+        <div style="background:red;grid-column: span 2;">Header</div>
+        <div style="background:blue;">Sidebar</div>
+        <div style="background:yellow;">Main Content</div>
+        <div style="background:green;grid-column: span 2;">Footer</div>
+
+    </div>
+</body>
+</html>

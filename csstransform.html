@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.btn {
+      background-color: rgb(121, 121, 255);
+      transition: all 2s ease-in-out;
+    }
+
+    .btn:active {
+      transform-origin: top left 10px;
+      transform:
+        rotate3d(34, 322, 33, 45deg)
+        rotateX(45deg) rotateY(45deg) rotateZ(45deg)
+        translate3d(10px, 2px, 34px)
+        translateX(10px) translateY(10px) translateZ(10px)
+        scale3d(1.5, 1.5, 1.5)
+        scaleX(1.5) scaleY(1.5) scaleZ(1.5);
+    }
+    </style>
+
+</head>
+<body>
+    <button class="btn">Click</button>
+</body>
+</html>
